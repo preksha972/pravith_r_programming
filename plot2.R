@@ -1,0 +1,5 @@
+library(ggplot2)
+library(dplyr)
+library(plotly)
+titanic<-read.csv("Titanic_train.csv")
+print(titanic)

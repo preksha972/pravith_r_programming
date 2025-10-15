@@ -1,0 +1,30 @@
+a=10
+b=10L
+c=TRUE
+a
+b
+c
+print(class(a))
+print(class(b))
+print(class(c))
+a=5+3i
+b=" i love india "
+c<-charToRaw(" i love india s")
+a
+b
+c
+print(class(a))
+print(class(b))
+print(class(c))
+v<-c(5,17,32,43,23)
+v
+v<-c("deon","prasoon","veiskja")
+v
+list1<-list(seq(5,7),2.32,3L,sin,tan,"car")
+list1
+print(class(list1))
+M=matrix(c("car",'bike',"aeroplane","ship","pravith"),nrow=2,ncol=3,byrow=FALSE)
+M
+print(class(M))
+a=array(c("car",'bike',"aeroplane","ship","pravith"),dim=c(3,3,9))
+a
